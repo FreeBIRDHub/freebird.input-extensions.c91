@@ -1,0 +1,3 @@
+MAINTENANCE_AGENCY_ID,CUBE_ID,NAME,CODE,FRAMEWORK_ID,CUBE_TYPE,LAYER,DESCRIPTION,VALID_FROM,VALID_TO,DI_EXPORT,IS_PUBLISHED
+FREEBIRD,C91SuppliedResult,C91SuppliedResult,C91SuppliedResult,,IL,EIL,Input adapter contract; one externally validated reporting scope; foreign keys use natural source identities,,,,false
+FREEBIRD,C91CalculatedResult,C91CalculatedResult,C91CalculatedResult,,IL,EIL,Derived historical market-risk calculation stage; executed from logical transformation rules in generated processing classes,,,,false

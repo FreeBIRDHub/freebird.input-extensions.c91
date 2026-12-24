@@ -1,0 +1,45 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube.csv",
+      "rows_written": 2,
+      "semantic_type": "cube",
+      "sha256": "1d44fed1247e5522f5b13686189e6bc7fdaf33ff73d58a1ca8863dc422120eb6",
+      "source_file": "artefacts/smcubes_artefacts/cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "rows_written": 29,
+      "semantic_type": "cube_structure_item",
+      "sha256": "0db53d7b639b516c61fd3b0671979f82d6297115497b6a8347091e48423424ab",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "rows_expected": 29
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.reference-definitions.c91"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.reference-definitions.c91": "v1.3.0"
+  },
+  "description": "C91 additions composed with unchanged FINREP modules.",
+  "module_id": "freebird.input-extensions.c91",
+  "module_type": "input_layer",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.input-extensions.c91"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
